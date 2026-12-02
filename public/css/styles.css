@@ -1,0 +1,50 @@
+body {
+  background-color: #f4efe6;
+  font-family: Georgia, serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+body > h1 {
+  background-color: #6b1e2e;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+form {
+  background-color: white;
+  border-left: 5px solid #6b1e2e;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+button {
+  background-color: #6b1e2e;
+  color: white;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 4px;
+}
+
+a {
+  color: #6b1e2e;
+  font-weight: bold;
+}
+
+.modal h1 {
+  font-size: 1.5rem;
+}
+
+.modal img {
+  float: left;
+  margin: 0 15px 10px 0;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  color: #555;
+}
